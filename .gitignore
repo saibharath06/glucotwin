@@ -1,0 +1,31 @@
+
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Test and coverage output
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local database and generated datasets
+data/*.sqlite
+data/*.sqlite3
+data/*.db
+
+# Generated model artifacts (recreated by training script)
+models/*.joblib
+models/*.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/

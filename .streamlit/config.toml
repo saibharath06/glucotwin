@@ -1,0 +1,32 @@
+[server]
+# Opens your browser automatically; showEmailPrompt=false skips Streamlit's first-run email question.
+headless = false
+showEmailPrompt = false
+runOnSave = false
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#4338CA"
+backgroundColor = "#F5F7FC"
+secondaryBackgroundColor = "#E9EEF8"
+textColor = "#0B1736"
+linkColor = "#0E7490"
+borderColor = "#D7DEEC"
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#4338CA", "#0891B2", "#C2410C"]
+
+[theme.sidebar]
+backgroundColor = "#0B1736"
+secondaryBackgroundColor = "#17244D"
+textColor = "#E3E9FA"
+primaryColor = "#22D3EE"
+borderColor = "#24336A"

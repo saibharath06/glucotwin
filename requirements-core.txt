@@ -1,0 +1,11 @@
+# Same as requirements.txt without SHAP. The setup scripts fall back to this file only if
+# installing requirements.txt fails; the app then uses global permutation importance.
+# Pinned to the versions installed and tested for this build.
+pandas==3.0.6
+numpy==2.4.6
+pydantic==2.14.1
+scikit-learn==1.8.0
+joblib==1.5.3
+streamlit==1.66.0
+plotly==7.1.0
+pytest==8.4.2
